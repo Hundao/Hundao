@@ -16,7 +16,7 @@ Software Engineer turned Indie Developer & Builder at [Orca Kobo](https://orcako
 </tr>
 <tr>
 <td><a href="https://furwise.app/"><img src="assets/furwise.png" width="28" /></a></td>
-<td><b><a href="https://furwise.app/">Furwise</a></b> - Coming this month. Welcome to wait for the launch with my cat</td>
+<td><b><a href="https://furwise.app/">Furwise</a></b> - Cat health assistant for iOS and Android</td>
 </tr>
 <tr>
 <td><a href="https://keban.furwise.app/"><img src="assets/keban.png" width="28" /></a></td>
